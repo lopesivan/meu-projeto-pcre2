@@ -1,0 +1,4 @@
+conan install . --output-folder=build --build=missing
+cmake --preset conan-release
+cmake --build --preset conan-release
+./build/build/Release/regex_example
